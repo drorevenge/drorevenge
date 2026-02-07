@@ -1,4 +1,6 @@
 ## Hi there 👋
+- My name is Alejandro Perez 
+- I'm currently studying Computer Engineering at SDSU on my last year
 
 <!--
 **drorevenge/drorevenge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
